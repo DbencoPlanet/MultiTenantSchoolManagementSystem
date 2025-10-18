@@ -1,0 +1,60 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Core", "Core", "{B4160D99-6E59-43E5-8AD9-C2B5F3DF32DC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MultiTenantSchoolManagementSystem.Application", "MultiTenantSchoolManagementSystem.Application\MultiTenantSchoolManagementSystem.Application.csproj", "{8CE43FD3-8CFD-4A55-B6AF-19F73AA3912D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MultiTenantSchoolManagementSystem.Domain", "MultiTenantSchoolManagementSystem.Domain\MultiTenantSchoolManagementSystem.Domain.csproj", "{1E33AEF0-95DC-49C4-B1BF-7A5104061C8A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{D7C7A342-5982-42F3-A371-5E10DD3AE3AD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MultiTenantSchoolManagementSystem.Infrastructure", "MultiTenantSchoolManagementSystem.Infrastructure\MultiTenantSchoolManagementSystem.Infrastructure.csproj", "{2CB7B70A-58C8-42F3-B04C-C90E6D199DC2}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Presentation", "Presentation", "{A9F0CA0D-2964-420B-9950-FDC92F5C2A1F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MultiTenantSchoolManagementSystem.Api", "MultiTenantSchoolManagementSystem.Api\MultiTenantSchoolManagementSystem.Api.csproj", "{30148ECC-0C19-42E9-9571-0D367596676D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8CE43FD3-8CFD-4A55-B6AF-19F73AA3912D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8CE43FD3-8CFD-4A55-B6AF-19F73AA3912D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8CE43FD3-8CFD-4A55-B6AF-19F73AA3912D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8CE43FD3-8CFD-4A55-B6AF-19F73AA3912D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1E33AEF0-95DC-49C4-B1BF-7A5104061C8A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1E33AEF0-95DC-49C4-B1BF-7A5104061C8A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1E33AEF0-95DC-49C4-B1BF-7A5104061C8A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1E33AEF0-95DC-49C4-B1BF-7A5104061C8A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2CB7B70A-58C8-42F3-B04C-C90E6D199DC2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2CB7B70A-58C8-42F3-B04C-C90E6D199DC2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2CB7B70A-58C8-42F3-B04C-C90E6D199DC2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2CB7B70A-58C8-42F3-B04C-C90E6D199DC2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{30148ECC-0C19-42E9-9571-0D367596676D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{30148ECC-0C19-42E9-9571-0D367596676D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{30148ECC-0C19-42E9-9571-0D367596676D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{30148ECC-0C19-42E9-9571-0D367596676D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{B4160D99-6E59-43E5-8AD9-C2B5F3DF32DC} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{8CE43FD3-8CFD-4A55-B6AF-19F73AA3912D} = {B4160D99-6E59-43E5-8AD9-C2B5F3DF32DC}
+		{1E33AEF0-95DC-49C4-B1BF-7A5104061C8A} = {B4160D99-6E59-43E5-8AD9-C2B5F3DF32DC}
+		{D7C7A342-5982-42F3-A371-5E10DD3AE3AD} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{2CB7B70A-58C8-42F3-B04C-C90E6D199DC2} = {D7C7A342-5982-42F3-A371-5E10DD3AE3AD}
+		{A9F0CA0D-2964-420B-9950-FDC92F5C2A1F} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{30148ECC-0C19-42E9-9571-0D367596676D} = {A9F0CA0D-2964-420B-9950-FDC92F5C2A1F}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6E7EC391-A060-439B-8E10-6523DA49186C}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,11 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace MultiTenantSchoolManagementSystem.Application.DTOs
+{
+    public record SchoolClassDto(Guid Id, string Name, int Year);
+    public record CreateOrUpdateSchoolClassDto(string Name, int Year);
+}
